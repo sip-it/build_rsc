@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:41:37.461187+00:00",
+  "generated_at": "2026-12-01T02:33:50.102138+00:00",
   "repository": {
     "owner": "sip-it",
     "name": "build_rsc",
@@ -52,7 +52,7 @@
   "stats": {
     "geoip": {
       "ru-blocked-community": {
-        "entries": 936,
+        "entries": 934,
         "invalid_or_skipped": 0,
         "duplicates_skipped": 0,
         "comment": "src=github:geoip:ru-blocked-community",
@@ -62,14 +62,14 @@
     },
     "geosite": {
       "antifilter-download-community": {
-        "entries": 484,
-        "exact_domains_for_match_subdomain": 485,
+        "entries": 0,
+        "exact_domains_for_match_subdomain": 0,
         "skipped": {},
         "duplicates_skipped": 0,
         "match_subdomain_duplicates_skipped": 0,
         "comment": "src=github:geosite:antifilter-download-community",
         "source_url": "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geosite/release/antifilter-download-community.txt",
-        "excluded_by_self_list": 1
+        "excluded_by_self_list": 0
       }
     },
     "self_list": {
@@ -78,8 +78,8 @@
       "optional": true,
       "source_url": "https://raw.githubusercontent.com/sip-it/build_rsc/self-list/self-list.txt",
       "geoip_entries": 18,
-      "geosite_entries": 279,
-      "geosite_exact_domains_for_match_subdomain": 279,
+      "geosite_entries": 326,
+      "geosite_exact_domains_for_match_subdomain": 326,
       "geoip_exclusions": 4,
       "geosite_exclusions": 1,
       "self_geoip_entries_excluded": 0,
@@ -87,14 +87,14 @@
       "self_geosite_match_subdomain_excluded": 0,
       "ignored": 1,
       "geoip_duplicates_skipped": 5,
-      "geosite_duplicates_skipped": 47,
-      "geosite_match_subdomain_duplicates_skipped": 47,
+      "geosite_duplicates_skipped": 0,
+      "geosite_match_subdomain_duplicates_skipped": 0,
       "geoip_comment": "src=github:self-list:geoip",
       "geosite_comment": "src=github:self-list:geosite"
     },
     "dns_adlist": {
       "category": "category-ads-all",
-      "entries": 189242,
+      "entries": 188494,
       "skipped": {
         "invalid_domain": 2
       },
@@ -109,12 +109,12 @@
       "geoip": 4,
       "geosite": 1,
       "geoip_entries_removed_from_community": 4,
-      "geosite_entries_removed_from_community": 1,
-      "match_subdomain_entries_removed": 1
+      "geosite_entries_removed_from_community": 0,
+      "match_subdomain_entries_removed": 0
     },
     "combined_rsc_domains": {
-      "entries": 610,
-      "pruned_redundant_children": 153,
+      "entries": 241,
+      "pruned_redundant_children": 85,
       "simplify_domains_for_match_subdomain": true
     }
   }
