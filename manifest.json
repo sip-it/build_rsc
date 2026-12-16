@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:08:47.599005+00:00",
+  "generated_at": "2026-12-16T08:41:55.569472+00:00",
   "repository": {
     "owner": "sip-it",
     "name": "build_rsc",
@@ -52,7 +52,7 @@
   "stats": {
     "geoip": {
       "ru-blocked-community": {
-        "entries": 915,
+        "entries": 927,
         "invalid_or_skipped": 0,
         "duplicates_skipped": 0,
         "comment": "src=github:geoip:ru-blocked-community",
@@ -94,7 +94,7 @@
     },
     "dns_adlist": {
       "category": "category-ads-all",
-      "entries": 198386,
+      "entries": 198688,
       "skipped": {
         "invalid_domain": 2
       },
