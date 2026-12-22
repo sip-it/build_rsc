@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:20:37.397667+00:00",
+  "generated_at": "2026-12-22T23:18:04.303216+00:00",
   "repository": {
     "owner": "sip-it",
     "name": "build_rsc",
@@ -94,7 +94,7 @@
     },
     "dns_adlist": {
       "category": "category-ads-all",
-      "entries": 201136,
+      "entries": 201325,
       "skipped": {
         "invalid_domain": 2
       },
